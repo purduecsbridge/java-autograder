@@ -1,5 +1,5 @@
 FROM gradescope/auto-builds:ubuntu-20.04
-ARG jdk_version=openjdk-15-jdk
+ARG jdk_version=openjdk-21-jdk
 
 # Add OpenJDK PPA and install JDK
 RUN add-apt-repository ppa:openjdk-r/ppa
